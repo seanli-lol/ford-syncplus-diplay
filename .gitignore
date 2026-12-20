@@ -3,6 +3,11 @@
 *.swp
 *.bak
 
+# Local AI agent & editor session files
+.agent/
+.agents/
+.zcode/
+
 # Compiled APKs, firmware archives, jars, and signing/MFi keys
 *.apk
 *.apk.idsig
