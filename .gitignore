@@ -1,0 +1,36 @@
+# OS & temporary files
+.DS_Store
+*.swp
+*.bak
+
+# Compiled APKs, firmware archives, jars, and signing/MFi keys
+*.apk
+*.apk.idsig
+*.idsig
+*.zip
+*.jar
+*.keystore
+*.jks
+*.pk8
+*.p7b
+
+# Local tool caches & extracted runtime assets
+work/gradle-home/
+work/home/
+work/runtime-assets/
+
+# Reverse-engineering dumps & intermediate build outputs
+work/compare/
+work/carup-analysis/
+work/diplay-analysis/
+work/build/ford-autobt/apktool_src/
+work/build/ford-autobt/classes*/
+work/build/ford-autobt/stub_classes*/
+work/build/ford-autobt/test_classes*/
+work/build/ford-autobt/dex*/
+work/build/ford-autobt/smali*/
+work/build/ford-autobt/verify*/
+
+# Nested external repositories
+work/diplay-upstream/
+reverse-skill/
