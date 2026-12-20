@@ -14,6 +14,9 @@
 *.pk8
 *.p7b
 
+# Local release artifacts (uploaded to GitHub Releases instead of git tree)
+release/
+
 # Local tool caches & extracted runtime assets
 work/gradle-home/
 work/home/

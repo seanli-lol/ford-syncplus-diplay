@@ -1,6 +1,6 @@
-# My CarPlay — 福特 SYNC+ 车机 DiPlay 定制补丁集
+# Ford SYNC+ DiPlay — 福特 SYNC+ 车机 CarPlay 增强补丁集
 
-面向**福特 SYNC+ 车机（i.MX8Q / Android 8.1 / API 27）**的 `DiPlay`（`0.2.22-ford.107` 基线）功能增强与兼容补丁工程，当前最新版本为 **`0.2.22-ford.107-autobt15`（`versionCode=271`）**。
+面向**福特 SYNC+ 车机（i.MX8Q / Android 8.1 / API 27）**的 `DiPlay`（基于 `0.2.22-ford.107` 基线）功能增强与兼容补丁工程，当前发布版本为 **`v0.1.0`**（内部构建 `0.2.22-ford.107-autobt15` / `versionCode=271`）。
 
 > 本仓库仅保存补丁源码、编译桩、单元测试、验证脚本与分析文档；成品 APK、反编译产物、车机刷机包及签名/MFi 密钥均已通过 [`.gitignore`](.gitignore) 排除，不纳入版本控制。
 
@@ -118,3 +118,16 @@ done
 - [SYNC+ 签名机制与 CarUp 4.0 兼容报告](work/report.md)
 - [DiPlay 主线构建 vs 福特定制版逆向对比](work/diplay-main-vs-ford.md)
 - [仪表投屏测试指南](work/build/cluster/TEST-GUIDE.md)
+
+---
+
+## 许可协议（License）
+
+本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE) 许可协议发布：
+
+- **允许**：个人自用、学习研究、非商业目的的修改与分享（分发时须保留本协议与下方版权声明）。
+- **禁止**：任何形式的商业用途（包括但不限于售卖安装包、收费安装/刷机服务、商业产品集成或引流捆绑等）。
+
+> Required Notice: Copyright (c) 2026 Sean Lee (https://github.com/seanli-lol/ford-syncplus-diplay)
+
+*免责声明：本项目按“原样”提供，仅供车机技术研究与个人非商业体验使用，不附带任何明示或默示担保。Ford、SYNC+、Apple CarPlay 及 DiPlay 等商标归各自权利人所有。*
