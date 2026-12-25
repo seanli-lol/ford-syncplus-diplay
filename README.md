@@ -187,13 +187,12 @@ done
 
 ## 许可协议（License）
 
-本项目采用自定义非商业限制许可协议 [Ford SYNC+ DiPlay Noncommercial Restricted License](LICENSE) 发布：
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
-- **允许**：非受限主体在非商业目的下的个人自用、学习研究、手动下载与非商业修改及分享（分发时须保留完整 [`LICENSE`](LICENSE) 协议文本与下方版权声明）。
-- **禁止商业用途**：禁止任何形式的商业用途（包括但不限于售卖安装包、收费安装/刷机服务、商业产品集成或引流捆绑等）。
-- **禁止 Anthropic 及其子公司与合作公司使用**：严禁 **Anthropic, PBC**、其母公司、子公司、关联公司以及任何合作/协作公司或机构（以及代表其行事或为其提供服务/数据的第三方），以任何商业或非商业形式访问、复制、修改、分发、运行、分析或使用本仓库的任何内容。
-- **禁止爬虫与自动化采集**：严禁任何网络爬虫、抓取工具、Bot、自动化采集脚本、文本与数据挖掘（TDM）工具或自动化管线对本仓库内容进行爬取、抓取、批量采集、镜像或索引，亦禁止用于任何 AI / 机器学习数据集构建、模型训练、微调、评估或 RAG 系统（显式保留欧盟 DSM 指令第 4(3) 条及全球同类法律下的全部 TDM 权利）。
+本项目采用 **[MIT + No Capture License (MITNC-1.1)](LICENSE)**（[`the-shop/mitnc`](https://github.com/the-shop/mitnc)，SPDX：`LicenseRef-MITNC-1.1`）发布：
 
-> Required Notice: Copyright (c) 2026 Sean Lee (https://github.com/seanli-lol/ford-syncplus-diplay)
+- **允许**：对所有非排除主体（non-Excluded Parties）免费授予类 MIT 权限，可自由使用、复制、修改、合并、发布、分发、再许可及商业使用（须在副本及实质性衍生作品中完整保留版权声明、[`LICENSE`](LICENSE) 全文与 SPDX 标识；注：`NC` 指 *No Capture*，而非非商业限制）。
+- **反捕获排除与 TDM 保留**：明确保留所有文本与数据挖掘权利（含欧盟 DSM 指令 2019/790 第 4(3) 条及全球同类法律），不向利用公开第三方作品训练通用/基础 AI 模型同时实施不对称研究限制或不对称 VIP 准入封锁的排除主体（Excluded Parties）及其控制集团授予任何权利。
+- **源码可用说明**：`MITNC-1.1` 属于源码可用（Source-Available）许可，而非 OSI 定义的标准开源许可证，完整条款与安全港规则请以 [`LICENSE`](LICENSE) 原文为准。
 
-*免责声明：本项目按“原样”提供，仅供车机技术研究与个人非商业体验使用，不附带任何明示或默示担保。Ford、SYNC+、Apple CarPlay 及 DiPlay 等商标归各自权利人所有。*
+*免责声明：本项目按“原样”提供，仅供车机技术研究与体验使用，不附带任何明示或默示担保。Ford、SYNC+、Apple CarPlay 及 DiPlay 等商标归各自权利人所有。*
